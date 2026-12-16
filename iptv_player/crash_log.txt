@@ -1,0 +1,2003 @@
+[2026-12-05 12:17:11] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-05 12:17:11] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-05 12:17:11] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-05 12:17:11] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-05 12:17:11] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-05 12:17:11] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-05 12:17:12] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-05 12:17:12] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-05 12:17:12] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-05 12:17:12] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-05 12:17:12] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-05 12:17:12] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-05 12:17:12] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-05 12:17:12] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-05 12:17:13] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-05 12:17:13] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-05 12:17:13] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-05 12:17:13] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-05 12:17:13] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-05 12:17:13] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-05 12:17:13] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-05 12:17:13] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-05 12:17:24] Arbetare updater_scan driver ut (stopp satt, inga skrivningar)
+
+
+[2026-12-09 04:46:06] GaGGo 420 Pro startade
+Global exception guard aktiv
+
+[2026-12-09 04:46:18] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-09 04:46:18] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:46:19] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-09 04:46:19] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:46:19] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-09 04:46:19] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:46:19] Automatisk backup verifierad · gaggo420_auto_20261209_044618.zip
+
+
+[2026-12-09 04:46:19] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 0, 'track_ids': [0], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-09 04:46:19] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:46:19] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 0, 'track_ids': [0], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:46:19] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:46:20] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 0, 'track_ids': [0], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:46:20] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:46:20] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 0, 'track_ids': [0], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:46:20] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:46:20] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 0, 'track_ids': [0], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:46:20] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:46:20] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 0, 'track_ids': [0], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:46:20] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:46:21] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 0, 'track_ids': [0], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:46:21] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:46:21] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 0, 'track_ids': [0], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:46:21] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:46:21] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 0, 'track_ids': [0], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:46:21] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:46:21] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 0, 'track_ids': [0], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:46:22] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:46:22] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 0, 'track_ids': [0], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:46:22] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:46:22] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 0, 'track_ids': [0], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:46:22] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:46:22] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 0, 'track_ids': [0], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:46:22] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:46:22] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 0, 'track_ids': [0], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:46:23] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:46:23] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 0, 'track_ids': [0], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:46:23] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:46:23] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 9, 'track_ids': [7, 9], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:46:23] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:46:23] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 9, 'track_ids': [7, 9], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:46:23] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:46:23] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 9, 'track_ids': [7, 9], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:46:24] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:46:32] Arbetare autoclean driver ut (stopp satt, inga skrivningar)
+
+
+[2026-12-09 04:46:33] Stängning: player misslyckades
+player returnerade False
+
+[2026-12-09 04:46:33] Stängningen markerades som OFULLSTÄNDIG
+player
+
+[2026-12-09 04:51:13] GaGGo 420 Pro startade
+Global exception guard aktiv
+
+[2026-12-09 04:51:34] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:35] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:35] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:35] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:35] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:36] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:36] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:36] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:36] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:37] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:37] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:37] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:37] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:38] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:38] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:38] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:38] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:39] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:39] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:39] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:39] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:40] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:40] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:40] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:40] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:41] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:41] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:41] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:41] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:42] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:51] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-09 04:51:51] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:52] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-09 04:51:52] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:52] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:52] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:51:52] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:52] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:51:52] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': True}
+
+[2026-12-09 04:51:52] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:53] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:53] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:53] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:53] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:54] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:54] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:54] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:54] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:55] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:55] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:55] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:55] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:56] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:56] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:56] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:51:56] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:52:01] Background message
+🧹 Cleaned 24 offline  •  Promoted 1 backups!
+
+[2026-12-09 04:52:26] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-09 04:52:26] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:52:27] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-09 04:52:27] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:52:27] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:52:27] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-09 04:52:27] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:52:27] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-09 04:52:27] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:52:27] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-09 04:52:28] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:52:28] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-09 04:52:28] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:52:28] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-09 04:52:28] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:52:28] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-09 04:52:28] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:52:28] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-09 04:52:29] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:52:29] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-09 04:52:29] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-09 04:52:29] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:52:29] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:52:29] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-09 04:52:30] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:52:30] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-09 04:52:30] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:52:30] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-09 04:52:30] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:52:30] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-09 04:52:30] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:52:30] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-09 04:52:31] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:52:31] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-09 04:52:31] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:52:31] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-09 04:52:31] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:52:31] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-09 04:52:31] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:52:31] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-09 04:52:32] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:52:32] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-09 04:53:03] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-09 04:53:03] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:53:03] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-09 04:53:03] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:53:04] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:53:04] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:53:04] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:53:04] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:53:04] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:53:04] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:53:04] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:53:04] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:53:05] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:53:05] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:53:05] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:53:05] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:53:05] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:53:05] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:53:05] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:53:06] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:53:06] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:53:06] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:53:06] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:53:06] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:53:06] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:53:06] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:53:07] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:53:07] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:53:07] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:53:07] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:53:07] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:53:07] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:53:07] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:53:07] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:53:08] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:53:08] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:53:08] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:53:08] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:53:08] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:53:08] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:53:08] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 04:53:08] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 04:59:41] Arbetare updater_scan driver ut (stopp satt, inga skrivningar)
+
+
+[2026-12-09 05:18:05] GaGGo 420 Pro startade
+Global exception guard aktiv
+
+[2026-12-09 05:18:16] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-09 05:18:16] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 05:18:16] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 05:18:16] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 05:18:17] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 05:18:17] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 05:18:17] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 05:18:17] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 05:18:17] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 05:18:17] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 05:18:17] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 05:18:18] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 05:18:18] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 05:18:18] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 05:18:18] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 05:18:18] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 05:18:18] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 05:18:18] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 05:18:19] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 05:18:19] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 05:18:19] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 05:18:19] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 05:18:19] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 05:18:19] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 05:18:19] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 05:18:19] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 05:18:20] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 05:18:20] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 05:18:20] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 05:18:20] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 05:18:20] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 05:18:20] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 05:18:20] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 05:18:20] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 05:18:21] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 05:18:21] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 05:18:21] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 05:18:21] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 05:18:21] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 05:18:21] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 05:18:21] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-09 05:18:21] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-09 05:18:37] Arbetare updater_scan driver ut (stopp satt, inga skrivningar)
+
+
+[2026-12-09 05:18:38] Arbetare autoclean driver ut (stopp satt, inga skrivningar)
+
+
+[2026-12-10 15:03:34] GaGGo 420 Pro startade
+Global exception guard aktiv
+
+[2026-12-10 15:03:47] Automatisk backup verifierad · gaggo420_auto_20261210_150346.zip
+
+
+[2026-12-10 15:04:16] Background message
+🧹 Cleaned 26 offline  •  Promoted 0 backups!
+
+[2026-12-10 15:04:23] Background message
+🧹 Cleaned 22 offline  •  Promoted 1 backups!
+
+[2026-12-10 15:04:25] Background message
+🧹 Cleaned 24 offline  •  Promoted 0 backups!
+
+[2026-12-10 15:09:14] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-10 15:09:14] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:14] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-10 15:09:15] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:15] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-10 15:09:15] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:15] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-10 15:09:15] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:15] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-10 15:09:15] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:15] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-10 15:09:16] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:16] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-10 15:09:16] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:16] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-10 15:09:16] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:16] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:16] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:17] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:17] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:17] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:17] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:17] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:17] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:17] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:17] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:18] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:18] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:18] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:18] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:18] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:18] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:18] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:18] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:19] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:19] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:19] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:19] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:19] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:19] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:19] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1, 2], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:19] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:29] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-10 15:09:29] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:29] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:29] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:30] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:30] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:30] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:30] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:30] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:30] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:30] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': True}
+
+[2026-12-10 15:09:30] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:31] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:31] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:31] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:31] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:32] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:32] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:32] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:32] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:33] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:33] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:33] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:33] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:34] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:34] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:34] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:44] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': -1, 'get_volume': -1, 'set_mute_rc': 'void', 'get_mute': -1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-10 15:09:44] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:44] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': -1, 'get_volume': -1, 'set_mute_rc': 'void', 'get_mute': -1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-10 15:09:44] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:45] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': -1, 'get_volume': -1, 'set_mute_rc': 'void', 'get_mute': -1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-10 15:09:45] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:45] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': -1, 'get_volume': -1, 'set_mute_rc': 'void', 'get_mute': -1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-10 15:09:45] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:45] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': -1, 'get_volume': -1, 'set_mute_rc': 'void', 'get_mute': -1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:45] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:45] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': -1, 'get_volume': -1, 'set_mute_rc': 'void', 'get_mute': -1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:45] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:46] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:46] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': -1, 'get_volume': -1, 'set_mute_rc': 'void', 'get_mute': -1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:46] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:46] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': -1, 'get_volume': -1, 'set_mute_rc': 'void', 'get_mute': -1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:46] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:46] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:46] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:46] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:47] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:47] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:47] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:47] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:47] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:47] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:47] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:47] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:48] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:48] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:48] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:48] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-10 15:09:48] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-10 15:09:49] Arbetare updater_scan driver ut (stopp satt, inga skrivningar)
+
+
+[2026-12-10 15:09:50] Stängning: player misslyckades
+player returnerade False
+
+[2026-12-10 15:09:50] Stängningen markerades som OFULLSTÄNDIG
+player
+
+[2026-12-15 18:38:43] GaGGo 420 Pro startade
+Global exception guard aktiv
+
+[2026-12-15 18:38:59] Automatisk backup verifierad · gaggo420_auto_20261215_183855.zip
+
+
+[2026-12-15 18:39:35] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 18:39:35] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:35] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:39:36] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:36] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': 0, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:39:36] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:36] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:39:37] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:37] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:39:37] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:37] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:39:38] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:38] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:39:38] Background message
+🧹 Cleaned 25 offline  •  Promoted 2 backups!
+
+[2026-12-15 18:39:39] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': True}
+
+[2026-12-15 18:39:39] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:40] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:40] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:40] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:41] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:41] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:42] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:42] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:43] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:43] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:44] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:44] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:45] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:45] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:45] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:49] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-15 18:39:49] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:50] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-15 18:39:50] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:50] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-15 18:39:51] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:51] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-15 18:39:51] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:52] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-15 18:39:52] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:52] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-15 18:39:52] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:53] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-15 18:39:53] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:53] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-15 18:39:54] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:54] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-15 18:39:54] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:54] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-15 18:39:54] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:55] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-15 18:39:55] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:55] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-15 18:39:56] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:56] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-15 18:39:56] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:56] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-15 18:39:57] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:57] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-15 18:39:57] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:57] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-15 18:39:57] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:58] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Ended', 'ready': False}
+
+[2026-12-15 18:39:58] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:58] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:59] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:39:59] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:00] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:04] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 18:40:04] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:04] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:05] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:05] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:05] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:06] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:06] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:06] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:06] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:07] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:07] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:07] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:08] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:08] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:08] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:08] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:08] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:08] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:09] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:09] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:09] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:09] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:09] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:09] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:10] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:10] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:10] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:10] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:10] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:10] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:11] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:11] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:11] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:11] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:11] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:11] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:12] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:12] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:12] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:12] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:12] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:34] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 18:40:34] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:34] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:34] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:34] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:35] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:35] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:35] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:35] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:35] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:35] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:35] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:36] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:36] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:36] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:36] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:36] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:36] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:37] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:37] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:37] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:37] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:37] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:37] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:38] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:38] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:38] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:38] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:38] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:38] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:39] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:39] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:39] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:39] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:40] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:40] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:40] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:40] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:40] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:40] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:41] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:41] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 3, 'track_ids': [3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:49] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 18:40:49] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:49] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 18:40:49] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:49] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 18:40:50] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:50] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 18:40:50] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:50] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 18:40:50] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:50] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:50] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:51] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:51] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:51] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:51] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:51] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:51] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:52] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:52] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:52] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:52] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:52] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:52] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:53] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:53] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:53] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:53] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:53] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:53] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:53] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:54] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:54] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1, 3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:54] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:54] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1, 3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:54] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:54] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1, 3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:54] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:55] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1, 3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:55] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:40:55] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1, 3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:40:55] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:41:04] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 18:41:04] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:41:04] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:41:04] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:41:05] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:41:05] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:41:05] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:41:05] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:41:05] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:41:05] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:41:06] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:41:06] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:41:06] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:41:06] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:41:06] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:41:06] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:41:06] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:41:07] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:41:07] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:41:07] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:41:07] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:41:07] audio.apply
+{'attempt': 10, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:41:07] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:41:08] audio.apply
+{'attempt': 11, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:41:08] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:41:08] audio.apply
+{'attempt': 12, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:41:08] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:41:08] audio.apply
+{'attempt': 13, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:41:08] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:41:08] audio.apply
+{'attempt': 14, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:41:09] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:41:09] audio.apply
+{'attempt': 15, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:41:09] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:41:09] audio.apply
+{'attempt': 16, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:41:09] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:41:09] audio.apply
+{'attempt': 17, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:41:10] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:41:10] audio.apply
+{'attempt': 18, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:41:10] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:41:10] audio.apply
+{'attempt': 19, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:41:10] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 18:41:10] audio.apply
+{'attempt': 20, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 1, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.NothingSpecial', 'ready': False}
+
+[2026-12-15 18:41:16] Arbetare updater_scan driver ut (stopp satt, inga skrivningar)
+
+
+[2026-12-15 18:41:17] Stängning: player misslyckades
+player returnerade False
+
+[2026-12-15 18:41:17] Stängningen markerades som OFULLSTÄNDIG
+player
+
+[2026-12-15 18:48:12] GaGGo 420 Pro startade
+Global exception guard aktiv
+
+[2026-12-15 18:49:02] Background message
+🧹 Cleaned 29 offline  •  Promoted 1 backups!
+
+[2026-12-15 19:00:58] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 1, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:00:58] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 19:00:58] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': True}
+
+[2026-12-15 19:01:13] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:01:13] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:01:13] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:01:13] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': True}
+
+[2026-12-15 19:01:52] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:01:53] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:01:53] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:01:53] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:01:54] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:01:54] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:01:54] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:01:55] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:01:55] audio.apply
+{'attempt': 8, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:01:55] audio.apply
+{'attempt': 9, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:02:04] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:02:05] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:02:05] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 19:02:05] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 19:02:06] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 19:02:06] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 19:02:06] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': True}
+
+[2026-12-15 19:02:08] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:02:09] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:02:28] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:02:28] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:02:29] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:02:29] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': 1, 'track_ids': [1], 'set_track_rc': None, 'state': 'State.Playing', 'ready': True}
+
+[2026-12-15 19:02:37] Background message
+🧹 Cleaned 27 offline  •  Promoted 3 backups!
+
+[2026-12-15 19:08:14] Background message
+🧹 Cleaned 21 offline  •  Promoted 0 backups!
+
+[2026-12-15 19:12:39] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:12:39] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:12:39] audio.apply
+{'attempt': 2, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 19:12:40] audio.apply
+{'attempt': 3, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 19:12:40] audio.apply
+{'attempt': 4, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 19:12:40] audio.apply
+{'attempt': 5, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 19:12:41] audio.apply
+{'attempt': 6, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 19:12:41] audio.apply
+{'attempt': 7, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Playing', 'ready': False}
+
+[2026-12-15 19:12:41] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:12:41] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': 3, 'track_ids': [1, 3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': True}
+
+[2026-12-15 19:12:46] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:12:47] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': 3, 'track_ids': [1, 3], 'set_track_rc': None, 'state': 'State.Playing', 'ready': True}
+
+[2026-12-15 19:13:24] Stängning: player misslyckades
+player returnerade False
+
+[2026-12-15 19:13:24] Stängningen markerades som OFULLSTÄNDIG
+player
+
+[2026-12-15 19:13:28] GaGGo 420 Pro startade
+Global exception guard aktiv
+
+[2026-12-15 19:14:21] Background message
+🧹 Cleaned 30 offline  •  Promoted 1 backups!
+
+[2026-12-15 19:14:50] audio.apply
+{'attempt': 0, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:14:50] audio.apply
+{'attempt': 1, 'request': 100, 'set_volume_rc': 0, 'get_volume': 100, 'set_mute_rc': 'void', 'get_mute': 0, 'want_mute': 0, 'track': -1, 'track_ids': [], 'set_track_rc': None, 'state': 'State.Opening', 'ready': False}
+
+[2026-12-15 19:15:21] Arbetare updater_scan driver ut (stopp satt, inga skrivningar)
+
+
+[2026-12-15 19:17:10] GaGGo 420 Pro startade
+Global exception guard aktiv
+
+[2026-12-15 19:17:59] GaGGo 420 Pro startade
+Global exception guard aktiv
+
+[2026-12-15 19:20:00] GaGGo 420 Pro startade
+Global exception guard aktiv
+
+[2026-12-15 19:20:56] GaGGo 420 Pro startade
+Global exception guard aktiv
+
+[2026-12-15 19:21:47] Background message
+🧹 Cleaned 27 offline  •  Promoted 0 backups!
+
+[2026-12-15 19:27:05] Arbetare updater_scan driver ut (stopp satt, inga skrivningar)
+
