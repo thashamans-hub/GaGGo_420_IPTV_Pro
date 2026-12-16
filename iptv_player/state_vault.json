@@ -1,0 +1,18 @@
+{
+  "shutdown_clean": true,
+  "last_tab": 4,
+  "last_channel": "stream",
+  "volume": 100,
+  "mini_visible": false,
+  "split_visible": false,
+  "ambient_on": false,
+  "font_scale": 100,
+  "macro_recent": [],
+  "window_geometry": [
+    160,
+    46,
+    1600,
+    940
+  ],
+  "shutdown_phase": "clean"
+}

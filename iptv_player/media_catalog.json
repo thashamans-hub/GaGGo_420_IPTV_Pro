@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "tmdb_api_key": "",
+  "sources": [],
+  "cache_ttl_hours": 24
+}

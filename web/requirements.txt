@@ -1,0 +1,4 @@
+# web/ — no additional packages.
+# Statisk, read-only webbkompanjon. Kräver ingen installation. 
+# Appens körberoenden ligger i iptv_player/requirements.txt (exakt PyQt5 + python-vlc).
+# Denna fil tillhandahålls så "requirements uppdaterade" är sant för web/: noll nya paket.

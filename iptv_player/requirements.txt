@@ -1,0 +1,12 @@
+# GaGGo 420 IPTV Pro v29.0 HÖJDPUNKTER + v30.0 WEB-COMPANION — körberoenden
+# Inga nya paket sedan v15.0/v16.0. V17–V30 använder endast standardbiblioteket.
+# v23.0 APEX PRIME, v24.0 APEX NEXUS, v25.0 APEX SENTINEL, v26.0 TFT BLITZ BATTLEFIELD,
+# v27.0 ALLA NYA FILMER OCH SERIER, v28.0 NEXT LEVEL, v29.0 HÖJDPUNKTER och v30.0 WEB-COMPANION
+# använder exakt samma två körberoenden — inga nya paket, inga nya bindings, ingen ny flik.
+# v30.0 `web/` read-only kompanjon (separat, statisk) kräver inga extra paket; `web/requirements.txt`=tom.
+# PyQt5 tillhandahåller GUI:t, palett, guider, fjärr, fokus och read-only paneler.
+PyQt5>=5.15.10,<6
+# python-vlc är endast bindings; VLC 64-bit installeras separat av INSTALL.bat.
+python-vlc>=3.0.20,<4
+
+

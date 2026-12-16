@@ -1,0 +1,20 @@
+{
+  "version": 4,
+  "saved_at": "2026-12-15 19:27:04",
+  "tab": "Discover",
+  "channel_url": "",
+  "channel_fp": "",
+  "channel_name": "stream",
+  "volume": 100,
+  "speed": "1×",
+  "aspect": "Fit",
+  "eq_preset": "Bass 420",
+  "ambient_open": false,
+  "discover_kind": "All",
+  "discover_sort": "New releases",
+  "discover_query": "",
+  "discover_saved_only": false,
+  "palette": "420 Canopy",
+  "cinema_mode": false,
+  "split_mode": false
+}

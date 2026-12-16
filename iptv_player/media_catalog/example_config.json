@@ -1,0 +1,36 @@
+{
+  "enabled": false,
+  "comment": "Copy to media_catalog.json next to the app. Credentials stay local. TMDB key can also be set with the TMDB_API_KEY environment variable.",
+  "tmdb_api_key": "",
+  "cache_ttl_hours": 6,
+  "sources": [
+    {
+      "id": "archive_public_domain",
+      "name": "Archive.org public domain",
+      "type": "archive_org",
+      "enabled": true,
+      "config": {}
+    },
+    {
+      "id": "my_movies",
+      "name": "My movie folder",
+      "type": "local_folder",
+      "enabled": false,
+      "config": {"path": "C:/Users/YourName/Videos"}
+    },
+    {
+      "id": "my_tmdb",
+      "name": "TMDB new releases",
+      "type": "tmdb_metadata",
+      "enabled": false,
+      "config": {}
+    },
+    {
+      "id": "my_iptv",
+      "name": "My paid IPTV VOD",
+      "type": "xtream_vod",
+      "enabled": false,
+      "config": {"base_url": "", "username": "", "password": ""}
+    }
+  ]
+}

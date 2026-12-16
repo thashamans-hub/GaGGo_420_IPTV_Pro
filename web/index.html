@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GaGGo 420 IPTV Pro — read-only web companion</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Hoppa till innehåll</a>
+<header>
+  <h1>🦎 GaGGo 420 IPTV Pro</h1>
+  <p class="tagline">Read-only web companion · lokalt genererad · inga streams · inga spelbara/stream-URL:er</p>
+</header>
+
+<main id="main" tabindex="-1">
+  <noscript><p class="notice">JavaScript krävs för att rendera den read-only listan. <a href="data.json">Öppna rå <code>data.json</code></a>. Inget påhittas; inga streams.</p></noscript>
+  <p class="notice">Källförtroende: endast auktoriserade källor; <strong>inga stream-URL:er</strong>. Se <a href="LEGAL_SOURCES.md">lagliga källor</a>. <strong>Inte juridisk rådgivning; <code>blocked</code>/<code>unverified</code>.</strong></p>
+  <section class="notice" id="notice">
+    <strong>Separat webbkompanjon, inte appen.</strong>
+    Detta är <em>inte</em> PyQt5+VLC-appen, inte en online-tjänst och inte en
+    public stream-spelare. Inget spelas, inga spelbara/stream-URL:er finns med,
+    inga konton, inget backend. Endast auktoriserade källor (lokala filer,
+    Archive.org public domain, TMDB-metadata/legala länkar, egna betalda
+    Xtream-abonnemang). Inget påhittat år/betyg/källa; saknad data sägs öppet.
+    Titel/beskrivning visas ordagrant + redactad.
+  </section>
+
+  <nav class="views" role="tablist" aria-label="Vyer">
+    <button type="button" class="view active" role="tab" aria-selected="true" aria-controls="view-alla" data-view="alla">🆕 Alla nya</button>
+    <button type="button" class="view" role="tab" aria-selected="false" aria-controls="view-hojdpunkter" data-view="hojdpunkter">✨ Höjdpunkter</button>
+    <button type="button" class="view" role="tab" aria-selected="false" aria-controls="view-kvalitet" data-view="kvalitet">📊 Datakvalitet</button>
+    <button type="button" class="view" role="tab" aria-selected="false" aria-controls="view-rapport" data-view="rapport">📄 Rapport</button>
+  </nav>
+
+  <!-- VIEW: Alla nya -->
+  <div class="view-pane" id="view-alla" role="tabpanel">
+    <section class="summary" id="summary">Laddar…</section>
+    <section class="controls">
+      <label>Typ
+        <select id="kind">
+          <option value="alla">Alla</option>
+          <option value="movie">Filmer</option>
+          <option value="series">Serier</option>
+        </select>
+      </label>
+      <label>Källa <select id="source"><option value="alla">Alla källor</option></select></label>
+      <label>Sortering
+        <select id="sort">
+          <option value="new">Nyast först</option>
+          <option value="rating">Högst betyg</option>
+          <option value="title">Titel A–Ö</option>
+        </select>
+      </label>
+      <label>Sök <input id="q" type="search" placeholder="titel eller beskrivning" aria-label="Sök titel eller beskrivning"></label>
+      <button type="button" id="reset" class="view">🔄 Rensa sök/filter</button>
+    </section>
+    <section id="count" class="count" aria-live="polite"></section>
+    <section id="caveats" class="caveats"></section>
+    <section id="items" class="items"></section>
+  </div>
+
+  <!-- VIEW: Höjdpunkter -->
+  <div class="view-pane hidden" id="view-hojdpunkter" role="tabpanel">
+    <section class="summary" id="highlights_summary">Laddar…</section>
+    <section id="highlights_newest" class="items"></section>
+    <h3>Högst betyg (bara när betyg finns)</h3>
+    <section id="highlights_rated" class="items"></section>
+    <pre class="report-pre" id="highlights_text"></pre>
+  </div>
+
+  <!-- VIEW: Datakvalitet -->
+  <div class="view-pane hidden" id="view-kvalitet" role="tabpanel">
+    <section class="summary" id="quality_summary">Laddar…</section>
+    <div class="grid">
+      <div class="card"><h3>Efter typ</h3><ul id="by_kind"></ul></div>
+      <div class="card"><h3>Efter källa</h3><ul id="by_source"></ul></div>
+      <div class="card"><h3>Per årtionde (kända år)</h3><ul id="by_decade"></ul></div>
+    </div>
+    <section id="quality_caveats" class="caveats"></section>
+  </div>
+
+  <!-- VIEW: Rapport -->
+  <div class="view-pane hidden" id="view-rapport" role="tabpanel">
+    <pre class="report-pre" id="report"></pre>
+    <h3>Fingerprints (SHA-256, redactad)</h3>
+    <ul id="fingerprints"></ul>
+    <p class="controls">
+      <a class="view" href="data.json" download="gaggo-data.json">⬇ Ladda ner data.json</a>
+      <button type="button" id="copy_fp" class="view">📋 Kopiera fingerprint</button>
+    </p>
+  </div>
+</main>
+
+<dialog id="detail" aria-label="Objektdetaljer">
+  <form method="dialog">
+    <h3 id="detail_title">Objekt</h3>
+    <p id="detail_meta" class="m"></p>
+    <div id="detail_badges" class="badges"></div>
+    <p id="detail_overview" class="o"></p>
+    <menu class="controls"><button type="submit" value="close">Stäng</button></menu>
+  </form>
+</dialog>
+
+<footer>
+  Read-only · <code>safe_io.redact()</code> · separata sajt på Netlify kan inte
+  nå din lokala app/<code>127.0.0.1:8420</code> · inget live · inget spelas ·
+  inga stream-URL:er. Den pinnade PyQt5+VLC-appen körs som desktop.
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
