@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# App data and local state (never commit user data or secrets)
+iptv_player/iptv.db
+iptv_player/iptv.db-shm
+iptv_player/iptv.db-wal
+iptv_player/*.db
+iptv_player/crash_log.txt
+iptv_player/*.log
+iptv_player/.credentials.vault.json
+iptv_player/remote_security.json
+iptv_player/session.json
+iptv_player/session.json.bak*
+iptv_player/session_timeline.json
+iptv_player/state_vault.json
+iptv_player/alerts.json
+iptv_player/macros.json
+iptv_player/media_catalog.json
+iptv_player/.gaggo_tmp_*
+
+# Builds and archives
+iptv_player/build/
+iptv_player/dist/
+iptv_player/backups/
+iptv_player/_archive_old/
+*.zip
+*.exe
+
+# fetched playlist cache and old backup tree
+iptv_player/data/fetch_cache/
+iptv_player_backup_20261120_004335/

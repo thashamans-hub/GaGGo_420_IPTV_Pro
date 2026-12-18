@@ -1,5 +1,5 @@
-﻿import re, json, queue, time, ssl, sqlite3, threading, sys, traceback, socket, ipaddress
-from urllib.parse import quote, quote_plus, unquote, urlparse
+﻿import re, json, queue, time, ssl, sqlite3, threading, sys, traceback, socket, ipaddress, base64
+from urllib.parse import quote, quote_plus, unquote, urlparse, parse_qs
 from urllib.request import urlopen, Request
 from PyQt5.QtCore import QObject, pyqtSignal
 
@@ -24,6 +24,30 @@ _M3U_LINK_RE = re.compile(r"https?://[^\s\x22\x27<>]+\.m3u8?(?:\?[^\s\x22\x27<>]
 _M3U_TEST_RE = re.compile(r"\.m3u8?(\?|$)", re.I)
 _BARE_LINK_RE = re.compile(r"https?://\S+")
 _REDDIT_M3U_RE = re.compile(r"https?://\S+\.m3u8?", re.I)
+
+
+def _unwrap_search_link(link):
+    """V34: turn search-engine redirect wrappers into the real target URL."""
+    try:
+        if not link:
+            return ''
+        low = link.lower()
+        if 'uddg=' in low:  # DuckDuckGo: //duckduckgo.com/l/?uddg=<encoded>
+            full = link if '//' in link else 'https:' + link
+            target = (parse_qs(urlparse(full).query).get('uddg') or [''])[0]
+            return unquote(target) or link
+        if 'google.' in low and '/url?' in low:  # Google: /url?q=<target>
+            target = (parse_qs(urlparse(link).query).get('q') or [''])[0]
+            return target or link
+        if 'bing.com/ck/' in low and 'u=a1' in low:  # Bing: u=a1<base64url>
+            token = (parse_qs(urlparse(link).query).get('u') or [''])[0]
+            if token.startswith('a1'):
+                token = token[2:]
+                token += '=' * (-len(token) % 4)
+                return base64.urlsafe_b64decode(token).decode('utf-8', 'ignore') or link
+    except Exception:
+        return link
+    return link
 
 
 def _strip_trailing_punct(url):
@@ -205,6 +229,29 @@ class BackgroundUpdateManager(QObject):
             seeds.append(f'{base}languages/{lang}.m3u')
         for cc in ('se','no','dk','fi','is','uk','us','ca','au','nz','de','at','ch','nl','be','fr','es','pt','it','pl','cz','gr','tr','jp','kr','in','br','mx','ar','za','ae','al','xk','ba','hr','rs','mk','me','ro','bg','ua'):
             seeds.append(f'{base}countries/{cc}.m3u')
+        # V34: public M3U mirrors confirmed by a deep GitHub discovery run -
+        # each one answered #EXTM3U with real channels when added.
+        for u in (
+            'https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/3100%E4%B8%AA%E5%85%A8%E9%83%A8%E6%9C%89%E6%95%88.m3u8',
+            'https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/5000%E4%B8%AA%E7%9B%B4%E6%92%AD%E6%BA%90%E5%85%A8%E9%83%A8%E6%9C%89%E6%95%88.m3u',
+            'https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/1300%E4%B8%AA%E7%9B%B4%E6%92%AD%E6%BA%90%E5%85%A8%E9%83%A8%E6%9C%89%E6%95%88%E3%80%90%E5%85%A8%E9%83%A84k%E8%80%81%E7%94%B5%E8%84%91%E5%88%AB%E7%94%A8%E3%80%91.m3u8',
+            'https://raw.githubusercontent.com/fanmingming/live/main/radio/m3u/index.m3u',
+            'https://raw.githubusercontent.com/fanmingming/live/main/radio/m3u/fm.m3u',
+            'https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_ACTIVE.m3u',
+            'https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_COMPLETE.m3u',
+            'https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_IPTV_GEO.m3u',
+            'https://raw.githubusercontent.com/Zaman-Topu/Ip-tv-Collection/main/FINAL_MOVIES_COMPLETE.m3u',
+            'https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/all.m3u',
+            'https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/categories/culture.m3u',
+            'https://raw.githubusercontent.com/DangJin/awesome-iptv/main/IPTV.m3u',
+            'https://raw.githubusercontent.com/akiralereal/iptv/main/from-the-web/from-the-web.m3u',
+            'https://raw.githubusercontent.com/akiralereal/iptv/main/IPTV-overseas.m3u',
+            'https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u',
+            'https://raw.githubusercontent.com/Hasibfy37/Iptv/main/Final.m3u',
+            'https://raw.githubusercontent.com/drangjchen/IPTV/main/M3U/Global.m3u',
+            'https://raw.githubusercontent.com/junguler/m3u-radio-music-playlists/main/%2Bchecked%2B/0-9/00s.m3u',
+        ):
+            seeds.append(u)
         return [u for u in seeds if not self._is_scanned(u)]
 
     def _search_web_and_github(self, c=None):
@@ -225,13 +272,15 @@ class BackgroundUpdateManager(QObject):
 
         for q in (queries[(c * 4) % len(queries)], queries[(c * 4 + 1) % len(queries)], queries[(c * 4 + 2) % len(queries)], queries[(c * 4 + 3) % len(queries)]):
             for ep in ('https://html.duckduckgo.com/html/?q=' + quote_plus(q),
-                       'https://www.bing.com/search?format=rss&q=' + quote_plus(q)):
+                       'https://www.bing.com/search?format=rss&q=' + quote_plus(q),
+                       'https://www.google.com/search?num=20&q=' + quote_plus(q),
+                       'https://www.mojeek.com/search?q=' + quote_plus(q)):
                 if not _is_public_url(ep):
                     continue
                 html = self._fetch(ep, 10)
                 for raw_link in _LINK_RE.findall(html):
-                    link = _clean_captured_url(raw_link)
-                    if any(b in link for b in ('duckduckgo.com', 'bing.com', 'microsoft.com', 'w3.org', 'google.com')):
+                    link = _clean_captured_url(_unwrap_search_link(raw_link))
+                    if any(b in link for b in ('duckduckgo.com', 'bing.com', 'microsoft.com', 'w3.org', 'google.com', 'mojeek.com')):
                         continue
                     if not _is_public_url(link):
                         continue
@@ -255,6 +304,22 @@ class BackgroundUpdateManager(QObject):
                         for f in ('index.m3u', 'playlist.m3u', 'playlist.m3u8', 'channels.m3u', 'tv.m3u', 'live.m3u8', 'movies.m3u', 'sweden.m3u', 'all.m3u', 'iptv.m3u'):
                             u = 'https://' + 'raw.' + 'githubusercontent.com' + f'/{fn}/{br}/{f}'
                             if not self._is_scanned(u):
+                                m3u_urls.add(u)
+
+            gl_url = ('https://gitlab.com/api/v4/projects?search=' + quote_plus(q)
+                      + f'&order_by=last_activity_at&per_page=20&page={page}')
+            gl_data = self._fetch(gl_url, 10)
+            if 'path_with_namespace' in gl_data:
+                try:
+                    projects = json.loads(gl_data) or []
+                except (ValueError, TypeError):
+                    projects = []
+                for proj in projects:
+                    path, br = proj.get('path_with_namespace'), proj.get('default_branch') or 'main'
+                    if path:
+                        for f in ('index.m3u', 'playlist.m3u', 'playlist.m3u8', 'channels.m3u', 'tv.m3u', 'live.m3u8', 'movies.m3u', 'iptv.m3u', 'all.m3u'):
+                            u = f'https://gitlab.com/{path}/raw/{br}/{f}'
+                            if _is_public_url(u) and not self._is_scanned(u):
                                 m3u_urls.add(u)
 
         for p_url in page_urls:

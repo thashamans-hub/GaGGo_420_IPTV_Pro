@@ -4880,6 +4880,10 @@ class IPTVMainWindow(QMainWindow):
         self.left_panel.setVisible(not on)
         if hasattr(self, 'zap_dock'): self.zap_dock.setVisible(not on)
         if hasattr(self, 'fx_bar'): self.fx_bar.setVisible(not on)
+        if on:
+            # V34: the toggle button lives IN the hidden panel - always say
+            # how to get back before the user is stuck.
+            self._notify('🎬 Cinema Mode - Esc för att gå tillbaka', 'info')
 
     def _refresh_quick_zap(self):
         if not hasattr(self, 'zap_layout'): return
@@ -6754,6 +6758,10 @@ class IPTVMainWindow(QMainWindow):
         scroll_bar = self.channel_list.verticalScrollBar()
         scroll_value = scroll_bar.value() if scroll_bar is not None else 0
         self.channel_list.blockSignals(True)
+        # V34: the old hard cap at 3000 silently hid most of a 10k library
+        # ("3000 of 9 912"). Uniform item sizes keep a full build cheap;
+        # 20000 stays as a pure safety net for absurd libraries.
+        item_cap = 20000
         self.channel_list.clear(); shown = total = 0
         view = getattr(self, '_channel_view', None)
         if view is None or len(view) != len(self.all_channels):
@@ -6773,7 +6781,7 @@ class IPTVMainWindow(QMainWindow):
             if sc != '🌍 All Countries' and sc not in g_parts and sc.lower() not in (ch.get('name') or '').lower(): continue
             if q and q not in hay: continue
             total += 1
-            if shown >= 3000: continue
+            if shown >= item_cap: continue
             shown += 1
             number = assigned_number or shown
             prefix = f'🔢{number:04d}' if number != shown else f'{shown:03d}'
@@ -9340,6 +9348,12 @@ class IPTVMainWindow(QMainWindow):
                 if item and item.data(Qt.UserRole) and item.data(Qt.UserRole).get('id'):
                     self._delete_channel_exactly(item.data(Qt.UserRole))
                 return
+        # V34: Cinema Mode hides the left panel that holds its own toggle.
+        # Esc must always be able to bring the normal layout back.
+        if (key == Qt.Key_Escape and getattr(self, 'btn_cinema', None) is not None
+                and self.btn_cinema.isChecked()):
+            self.btn_cinema.setChecked(False)
+            return
         if key == Qt.Key_R: self._toggle_record_truthful(); return
         if key == Qt.Key_S: self.video_player.take_snapshot(); return
         super().keyPressEvent(event)

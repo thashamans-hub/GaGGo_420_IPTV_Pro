@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GaGGo 420 IPTV Pro v21.0 APEX PRO</title>
+<style>
+  :root { color-scheme: dark; --bg:#0b1020; --panel:#121a30; --line:#263353;
+          --text:#eaf0ff; --muted:#9fb0d0; --accent:#54e0c1; --accent2:#ffb454; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(1200px 600px at 15% -10%,#1b2b50 0%,var(--bg) 60%);
+         color:var(--text); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:980px; margin:0 auto; padding:40px 20px 70px; }
+  header { border-bottom:1px solid var(--line); padding-bottom:24px; margin-bottom:28px; }
+  h1 { margin:0 0 6px; font-size:clamp(28px,5vw,44px); letter-spacing:-.02em; }
+  .sub { color:var(--accent); font-weight:700; }
+  .made { color:var(--muted); margin-top:10px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+  section { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:20px; }
+  h2 { margin:0 0 10px; font-size:20px; }
+  h3 { margin:18px 0 6px; font-size:16px; color:var(--accent2); }
+  p, li { color:var(--muted); }
+  ul { margin:8px 0 0; padding-left:20px; }
+  code { background:#0a1226; border:1px solid var(--line); border-radius:6px; padding:1px 6px; color:var(--text); }
+  .facts { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+  .fact { background:#0a1226; border:1px solid var(--line); border-radius:999px; padding:8px 14px; font-size:14px; }
+  .fact b { color:var(--accent); }
+  footer { margin-top:34px; border-top:1px solid var(--line); padding-top:18px; color:var(--muted); font-size:14px; }
+  .ok { color:var(--accent); font-weight:700; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>🦎 GaGGo 420 IPTV Pro <span class="sub">v21.0 APEX PRO</span></h1>
+  <div class="made">En fast, statisk sida för alla som vill stanna kvar. Ingen inloggning, inga skript, inga externa resurser.</div>
+  <div class="facts">
+    <span class="fact"><b>45</b> V21-kontroller</span>
+    <span class="fact"><b>1499</b> kontroller i V4–V21</span>
+    <span class="fact"><b>0</b> fel</span>
+    <span class="fact"><b>9/9</b> endpoints 200</span>
+    <span class="fact"><b>73/73</b> py_compile</span>
+  </div>
+</header>
+
+<div class="grid">
+  <section>
+    <h2>🧭 APEX Zap Compass</h2>
+    <p>Förklarbara kanalförslag byggda enbart på lokal historik, den redan laddade kanalistan och lokal EPG. Varje förslag visar poäng, typ och ett mänskligt motiv. Utan historik föreslås ingenting.</p>
+    <p>Öppnas med <code>apex.compass</code> i samma fönster. Spelning går genom samma skyddade återupptag-väg som Continue Watching.</p>
+  </section>
+
+  <section>
+    <h2>❄ APEX Freeze Guard</h2>
+    <p>Adaptiv stall-detektering som kräver tre användbara prover och två upprepade stillaståenden innan den föreslår failover. Tröskeln clampas till 2–20 sekunder med fallback på 8.</p>
+    <p>Saknad data rapporteras som <code>unknown</code>, aldrig som ett påhittat fel. Varje ny kanal börjar med ett rent fönster.</p>
+  </section>
+
+  <section>
+    <h2>📡 APEX Signal Scope</h2>
+    <p>Lokal VLC-statistik från den Media som faktiskt spelar: bitrate i Mbit/s, förlorade buffertar och en liten sparkline. Okända mätvärden förblir okända.</p>
+    <p>Visas i statusbadgen och via <code>apex.telemetry</code>. Uppdateras en gång per sekund utan nätverksanrop.</p>
+  </section>
+
+  <section>
+    <h2>🛡 Gränser som gäller</h2>
+    <ul>
+      <li>Endast lokala filer, public domain från Archive.org, TMDB-metadata/trailers/legal links och egna betalda Xtream-abonnemang.</li>
+      <li>Ingen crawler-expansion, site-crawling, HTML/m3u8-harvesting eller publicering av stream-URL:er.</li>
+      <li>Inga nya beroenden: PyQt5 och python-vlc räcker.</li>
+      <li>Ingen ny flik före Live TV. Alla verktyg finns i befintligt fönster/palett.</li>
+      <li>Tom remote-PIN = no-auth; odekrypterbar PIN = <code>503</code>.</li>
+      <li>Redaction sker bara i <code>safe_io.redact()</code>.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>✅ Verifierat</h2>
+    <p>V21-sviten: <span class="ok">1499 kontroller, 0 fel</span>. Hela sviten, inklusive V4–V20, är grön. Live-fönstret visar <code>v21.0 APEX PRO</code>, alla nio endpoints svarar 200, stängningen är <code>clean</code> och port 8420 är ledig efteråt.</p>
+    <p>Isolerat PIN-test: korrupt vault → <code>503</code>, tom vault → <code>200</code>. Synk till <code>E:\hmm</code> och fyra rena Desktop-ZIP:ar verifierade utan läckor eller fel.</p>
+  </section>
+
+  <section>
+    <h2>📦 Installation</h2>
+    <p>Ladda ner <code>GaGGo_420_IPTV_Pro_v21_Apex_Installer.zip</code> från skrivbordet, packa upp och kör <code>INSTALL.bat</code>. Den installerar Python, VLC 64-bit, appen och en genväg med ett klick.</p>
+    <p>Full självanalys och alla fynd finns i <code>MEGA_PLAN_V21.md</code>. Tekniska detaljer om tema/Discover finns i <code>DISCOVER_AND_THEME.md</code>.</p>
+  </section>
+</div>
+
+<footer>
+  🦎 GaGGo 420 IPTV Pro v21.0 APEX PRO — Made by GaGGo. Denna sida är statisk och gör inga nätverksanrop.
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GaGGo 420 IPTV Pro v25.0 APEX SENTINEL</title>
+<style>
+  :root { color-scheme: dark; --bg:#070b18; --panel:#101a30; --line:#28385d;
+          --text:#eef4ff; --muted:#a7b7d6; --accent:#5cf2c8; --accent2:#ffb454;
+          --warn:#ff8f8f; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:
+      radial-gradient(900px 520px at 85% -10%, #23345f 0%, transparent 62%),
+      radial-gradient(1000px 620px at 5% 110%, #142b46 0%, var(--bg) 58%);
+      color:var(--text); font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:1040px; margin:0 auto; padding:42px 20px 72px; }
+  header { border-bottom:1px solid var(--line); padding-bottom:26px; margin-bottom:30px; }
+  h1 { margin:0 0 8px; font-size:clamp(28px,5vw,46px); letter-spacing:-.025em; }
+  .sub { color:var(--accent); text-shadow:0 0 24px rgba(92,242,200,.35); }
+  .made { color:var(--muted); margin-top:12px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; }
+  section { background:linear-gradient(160deg,var(--panel),#0c1428); border:1px solid var(--line);
+            border-radius:16px; padding:20px; box-shadow:0 14px 34px rgba(0,0,0,.22); }
+  h2 { margin:0 0 10px; font-size:20px; }
+  h3 { margin:16px 0 6px; font-size:15px; color:var(--accent2); }
+  p, li { color:var(--muted); }
+  ul { margin:8px 0 0; padding-left:20px; }
+  code { background:#081024; border:1px solid var(--line); border-radius:6px;
+         padding:1px 6px; color:var(--text); }
+  .facts { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+  .fact { background:#081024; border:1px solid var(--line); border-radius:999px;
+          padding:8px 14px; font-size:14px; }
+  .fact b { color:var(--accent); }
+  footer { margin-top:36px; border-top:1px solid var(--line); padding-top:18px;
+           color:var(--muted); font-size:14px; }
+  .ok { color:var(--accent); font-weight:700; }
+  .bad { color:var(--warn); font-weight:700; }
+  .bar { height:5px; border-radius:4px; background:#1b2948; overflow:hidden; margin:12px 0 0; }
+  .bar i { display:block; height:100%; width:82%; background:linear-gradient(90deg,var(--accent),var(--accent2)); }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>🦎 GaGGo 420 IPTV Pro <span class="sub">v25.0 APEX SENTINEL</span></h1>
+  <div class="made">Samma fönster. Samma gränser. Mer insyn. En statisk, lokal sida — inga skript, inga externa resurser.</div>
+  <div class="facts">
+    <span class="fact"><b>3</b> nya read-only-moduler</span>
+    <span class="fact"><b>14</b> dialoger offscreen</span>
+    <span class="fact"><b>0</b> nya beroenden</span>
+    <span class="fact"><b>0</b> nätverksanrop</span>
+    <span class="fact"><b>2,5 s</b> avslutsbudget</span>
+  </div>
+  <div class="bar"><i></i></div>
+</header>
+
+<div class="grid">
+  <section>
+    <h2>💚 APEX Sentinel Pulse</h2>
+    <p>En preflight som svarar på frågan du faktiskt ställer: <em>varför är det tyst, och är retry-loopen fortfarande armed?</em></p>
+    <p>Aktiv deck, mute-intent, ljudspår, timers, stängningsbudget, databas­lås, fjärrlyssnare och samtycke visas med allvarlighetsgrad. Öppnas med <code>apex.pulse</code>. Inget ändras.</p>
+  </section>
+
+  <section>
+    <h2>🔎 APEX Incident Forensics</h2>
+    <p>Lokala händelser samlas till en tidslinje med återkommande ljud- och avslutsfel, redacterade genom <code>safe_io.redact()</code>.</p>
+    <p>Ingen logg skrivs, ingen URL visas och inget skickas någonstans. Öppnas med <code>apex.forensics</code>.</p>
+  </section>
+
+  <section>
+    <h2>🎯 APEX Command Drills</h2>
+    <p>Korsreviderar palettkommandon mot GUI-metoder och fjärr-allowlist. Döda kommandon, dubbletter och tomma etiketter syns innan användaren hittar dem.</p>
+    <p>Öppnas med <code>apex.drills</code>. Inget kommando körs — granskningen är statisk och lokal.</p>
+  </section>
+
+  <section>
+    <h2>🛡 Arv från V22–V24</h2>
+    <p>Channel Doctor, Zap Queue, Proof Ledger, Zap Compass, Telemetri, Trend Scope, Schedule Lab, Source Inventory, Resume Radar, EPG Spectrum och Macro Foundry finns kvar.</p>
+    <p>Ljud appliceras via retry mot riktig libvlc-utgång, och avslutet är tidsbundet med ärlig <code>incomplete</code>-status.</p>
+  </section>
+
+  <section>
+    <h2>🚫 Gränser som gäller</h2>
+    <ul>
+      <li>Endast lokala filer, public domain från Archive.org, TMDB-metadata/trailers/legal links och egna betalda Xtream-abonnemang.</li>
+      <li>Ingen crawler-expansion, site-crawling, HTML/m3u8-harvesting eller publicering av stream-URL:er.</li>
+      <li>Inga nya beroenden: PyQt5 och python-vlc räcker.</li>
+      <li>Ingen ny flik före Live TV. Alla verktyg finns i befintligt fönster/palett.</li>
+      <li>Tom remote-PIN = no-auth; odekrypterbar PIN = <code>503</code>.</li>
+      <li>Redaction sker bara i <code>safe_io.redact()</code>.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>✅ Verifierat</h2>
+    <p><span class="ok">Helheten körs om för V25</span> — V4–V25-sviten, kompilering, dialoger, live, PIN och offline-<code>clean</code>. Resultaten skrivs in i <code>MEGA_PLAN_V25.md</code>.</p>
+    <p>Synk till <code>E:\hmm</code> och rena Desktop-ZIP:ar verifieras mot källan utan läckor eller fel.</p>
+  </section>
+
+  <section>
+    <h2>📦 Installation</h2>
+    <p>Ladda ner <code>GaGGo_420_IPTV_Pro_v25_Apex_Sentinel_Installer.zip</code>, packa upp och kör <code>INSTALL.bat</code>. Den installerar Python, VLC 64-bit, appen och en genväg med ett klick.</p>
+    <p>Full självanalys och alla fynd finns i <code>MEGA_PLAN_V25.md</code>.</p>
+  </section>
+</div>
+
+<footer>
+  🦎 GaGGo 420 IPTV Pro v25.0 APEX SENTINEL — Made by GaGGo. Denna sida är statisk och gör inga nätverksanrop.
+</footer>
+</main>
+</body>
+</html>
